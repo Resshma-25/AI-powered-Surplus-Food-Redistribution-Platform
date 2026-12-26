@@ -9,7 +9,7 @@ from sqlalchemy.orm import sessionmaker
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=Path(__file__).with_name(".env"), extra="ignore")
     db_host: str = "localhost"
-    db_port: int = Field(3306, ge=1, le=65535)
+    db_port: int = Field(4000, ge=1, le=65535)
     db_name: Literal["foodrescue_db"] = "foodrescue_db"
     db_user: str = "root"
     db_password: SecretStr = SecretStr("")
@@ -22,7 +22,11 @@ class Settings(BaseSettings):
 settings = Settings()
 url = URL.create("mysql+pymysql", username=settings.db_user,
                  password=settings.db_password.get_secret_value(), host=settings.db_host,
-                 port=settings.db_port, database=settings.db_name, query={"charset":"utf8mb4"})
+                 port=settings.db_port, database=settings.db_name, query={
+    "charset": "utf8mb4",
+    "ssl_verify_cert": "true",
+    "ssl_verify_identity": "true"
+})
 engine = create_engine(url, pool_pre_ping=True, isolation_level="READ COMMITTED", connect_args={"connect_timeout": 4})
 Session = sessionmaker(engine, expire_on_commit=False)
 
@@ -34,7 +38,10 @@ def get_session():
 
 def check(connection):
     version, name = connection.execute(text("SELECT VERSION(), DATABASE()")).one()
-    if not version.startswith("8.") or "mariadb" in version.lower() or name != settings.db_name:
+    if not (
+    "tidb" in version.lower()
+    or (version.startswith("8.") and "mariadb" not in version.lower())
+) or name != settings.db_name:
         raise RuntimeError("Expected MySQL 8.x and foodrescue_db")
     return version
 
