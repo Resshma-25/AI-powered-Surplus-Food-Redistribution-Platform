@@ -1,0 +1,32 @@
+.env
+.venv/
+__pycache__/
+node_modules/
+dist/
+uploads/*
+!uploads/.gitkeep
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+docs/project_demo/vendor/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe

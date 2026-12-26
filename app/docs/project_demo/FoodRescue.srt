@@ -1,0 +1,36 @@
+1
+00:00:00,550 --> 00:00:03,800
+Every day, good food goes to waste
+
+2
+00:00:03,850 --> 00:00:06,550
+while communities need support.
+
+3
+00:00:06,950 --> 00:00:08,600
+Meet FoodRescue,
+
+4
+00:00:08,700 --> 00:00:12,250
+an intelligent platform connecting food providers,
+
+5
+00:00:12,300 --> 00:00:15,400
+NGOs, and volunteers.
+
+6
+00:00:15,750 --> 00:00:18,000
+With AI-powered assistance,
+
+7
+00:00:18,050 --> 00:00:21,600
+smart donation management, and delivery tracking,
+
+8
+00:00:21,700 --> 00:00:25,750
+we turn surplus food into meaningful impact.
+
+9
+00:00:26,050 --> 00:00:29,650
+FoodRescue — good food deserves a second chance.
+

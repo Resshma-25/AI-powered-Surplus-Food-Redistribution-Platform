@@ -1,0 +1,13 @@
+.fr-chat{position:fixed;right:clamp(12px,2.5vw,34px);bottom:22px;z-index:1100;font:15px/1.5 "Segoe UI",sans-serif;color:#123c2d}
+.fr-chat .launcher,.fr-chat header{background:#106641;color:white;display:flex;align-items:center;gap:10px;padding:16px;font-weight:700}
+.fr-chat .launcher{border-radius:100%;box-shadow:0 7px 25px #003a2840}
+.fr-chat section{width:min(385px,92vw);background:white;border-radius:24px;box-shadow:0 12px 54px #08291938;overflow:hidden;display:flex;flex-direction:column;max-height:86dvh}
+.fr-chat header button{margin-left:auto}
+.conversation{padding:18px;overflow:auto;max-height:58dvh;overflow-wrap:anywhere}
+.conversation button,.conversation .mine,.conversation .reply{display:block;text-align:left;padding:10px 14px;border-radius:16px;margin-top:12px}
+.conversation button{border:1px solid #b8d6c6;font-size:14px}
+.conversation button:hover,.conversation .mine{background:#d9f4dc}
+.conversation .reply{background:#f3f6f4}
+.conversation small,.conversation .reply p{display:block;margin-top:8px}
+.fr-chat form{display:flex;padding:10px 16px;gap:10px}
+.fr-chat .cta{margin:10px;font-size:14px}

@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy>=2,<3
+alembic
+pymysql[rsa]
+pydantic-settings
+pyjwt
+argon2-cffi
+python-multipart
+email-validator
+pillow
+reportlab>=4.2,<5
